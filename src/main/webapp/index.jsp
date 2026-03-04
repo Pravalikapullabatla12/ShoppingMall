@@ -4,6 +4,7 @@
 <html>
 <head>
 <meta charset="UTF-8">
+<<<<<<< HEAD
 <title>Admin Login</title>
 
 <style>
@@ -97,5 +98,14 @@
     </form>
 </div>
 
+=======
+<title>Insert title here</title>
+</head>
+<body>
+
+<% response.sendRedirect("user/home.jsp"); %>
+
+ 
+>>>>>>> main
 </body>
 </html>
